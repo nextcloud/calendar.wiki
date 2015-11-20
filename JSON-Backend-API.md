@@ -1,3 +1,6 @@
+OBSOLETE - WILL BE REMOVED
+==========================
+
 The json backend api provides you with information about backends.
 
 Calls:
