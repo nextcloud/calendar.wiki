@@ -1,3 +1,6 @@
+OBSOLETE - WILL BE REMOVED
+==========================
+
 index: GET /v1/subscriptions 
 
 show: GET /v1/subscriptions/id
