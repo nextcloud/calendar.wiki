@@ -1,3 +1,6 @@
+OBSOLETE - WILL BE REMOVED
+==========================
+
 The json timezone api provides you with information about olsen timezones.
 
 Calls:
