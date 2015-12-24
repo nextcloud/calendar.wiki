@@ -68,13 +68,12 @@
 
    **Required:**
  
-   `newView=[string]`
+    * `newView=[string]`
 
-  * **Possible values:**
-
-    * `agendaDay`
-    * `agendaWeek`
-    * `month`
+     * **Possible values:**
+       * `agendaDay`
+        * `agendaWeek`
+        * `month`
 
 * **Data Params**
 
