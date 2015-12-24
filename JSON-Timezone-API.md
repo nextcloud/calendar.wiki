@@ -21,7 +21,7 @@
 
 * **Success Response:**
 
-  ```json
+  ```javascript
   ["AMERICA-NEW_YORK.ics", "EUROPE-BERLIN.ics", "EUROPE-LONDON.ics"]
   ```
 
@@ -29,7 +29,7 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:**
-  ```json
+  ```javascript
 { message: "Current user is not logged in" }
   ```
 
@@ -97,7 +97,7 @@ END:VTIMEZONE
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:**
-  ```json
+  ```javascript
 { message: "Current user is not logged in" }
   ```
 
