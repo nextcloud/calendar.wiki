@@ -1,4 +1,18 @@
 ## Overview
-         | release date   | end of life | current version         | next version         | requires ownCloud |
-:-------:|---------------:|------------:|------------------------:|---------------------:|------------------:|
-**1.0.0**| 2016-03-08     |   2016-12   |   -                     |**1.0.0 (2016-03-08)**| **9.0**           |
+       | release date   | requires ownCloud | contains security fixes | Changelog |
+:-----:|---------------:|------------------:|------------------------:|----------:|
+**1.0**| 2016-03-08     | **9.0**           | :x:                     | tbd       |
+**1.1**| April 2016     | **9.0**           |                         |           |
+**1.2**| May 2016       | **9.0**           |                         |           |
+**1.3**| June 2016      | **9.0**           |                         |           |
+**...**| ...            | ...               |                         |           |
+
+### Versioning Scheme
+The ownCloud calendar app uses the `major.maintenance` versioning scheme.
+
+### Supported ownCloud versions
+We aim to maintain only one version of the app that works for all ownCloud versions.
+
+### Release schedule
+We release a new maintenance version every 4 to 6 weeks.
+These releases will include bug-fixes as well as new features.
