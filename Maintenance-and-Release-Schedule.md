@@ -1,11 +1,11 @@
 ## Overview
-       | release date   | requires ownCloud | contains security fixes | Changelog |
-:-----:|---------------:|------------------:|------------------------:|----------:|
-**1.0**| 2016-03-08     | **9.0**           | :x:                     | tbd       |
-**1.1**| April 2016     | **9.0**           |                         |           |
-**1.2**| May 2016       | **9.0**           |                         |           |
-**1.3**| June 2016      | **9.0**           |                         |           |
-**...**| ...            | ...               |                         |           |
+       | release date   | requires ownCloud | security fixes | Changelog |
+:-----:|---------------:|------------------:|---------------:|----------:|
+**1.0**| 2016-03-08     | **9.0**           | :x:            | tbd       |
+**1.1**| April 2016     | **9.0**           |                |           |
+**1.2**| May 2016       | **9.0**           |                |           |
+**1.3**| June 2016      | **9.0**           |                |           |
+**...**| ...            | ...               |                |           |
 
 ### Versioning Scheme
 The ownCloud calendar app uses the `major.maintenance` versioning scheme.
