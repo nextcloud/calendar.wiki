@@ -10,6 +10,7 @@ The APIs described here are only for use within calendar app and __not supposed 
 Please use the caldav interface in core if you want to access calendars and events.
 
 ## Resources
+* [Building a CalDAV client](http://sabre.io/dav/building-a-caldav-client/)
 * [RFC5545 iCalendar](https://tools.ietf.org/html/rfc5545)
 * [RFC4791 CalDAV](https://tools.ietf.org/html/rfc4791)
 * [RFC6638 CalDAV Scheduling](https://tools.ietf.org/html/rfc6638)
