@@ -11,8 +11,9 @@
 The ownCloud calendar app uses the `major.maintenance` versioning scheme.
 
 ### Supported ownCloud versions
-We aim to maintain only one version of the app that works for all ownCloud versions.
+We aim to maintain only one version of the app that works for all ownCloud versions.  
+If maintaining support for an older ownCloud version required unreasonable effort, we would consider dropping support for it.
 
 ### Release schedule
-We release a new maintenance version every 4 to 6 weeks.
+We release a new maintenance version every 4 to 6 weeks.  
 These releases will include bug-fixes as well as new features.
