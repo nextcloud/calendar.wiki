@@ -12,3 +12,7 @@ This feature is currently scheduled for ownCloud 9.1! Please see [core#22734](ht
 
 Publishing of calendars is currently not supported, but scheduled for the upcoming 9.1 release.
 You can track the progress in [core#22735](https://github.com/owncloud/core/issues/22735).
+
+> Why can't I see the share icon in the left sidebar?
+
+You most likely use an ad-blocker that causes this trouble. Please disable it for ownCloud.
