@@ -16,3 +16,8 @@ You can track the progress in [core#22735](https://github.com/owncloud/core/issu
 > Why can't I see the share icon in the left sidebar?
 
 You most likely use an ad-blocker that causes this trouble. Please disable it for ownCloud.
+
+> Why is the asset pipeline feature not supported at the moment?
+
+Due to an upstream bug we are currently not able to support this feature.
+You can track the upstream issue [here](https://github.com/tchwork/jsqueeze/issues/39)
