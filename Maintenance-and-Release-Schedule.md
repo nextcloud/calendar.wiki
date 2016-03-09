@@ -17,4 +17,5 @@ If maintaining support for an older ownCloud version required unreasonable effor
 ### Release schedule
 We release a new maintenance version every 4 to 6 weeks.  
 These releases will include bug-fixes as well as new features.  
-Currently all future releases are scheduled for the second Tuesday each month.
+Currently all future releases are scheduled for the second Tuesday each month.  
+Or as we like to say it: `RRULE:FREQ=MONTHLY;INTERVAL=1;BYDAY=2TU` :wink:
