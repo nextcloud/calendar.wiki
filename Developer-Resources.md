@@ -1,5 +1,5 @@
 * [Building a CalDAV client](http://sabre.io/dav/building-a-caldav-client/)
-* [ICAL.JS reference](http://mozilla-comm.github.io/ical.js/api/index.html)
+* [jsical reference](http://mozilla-comm.github.io/ical.js/api/index.html)
 * [RFC5545 iCalendar](https://tools.ietf.org/html/rfc5545)
 * [RFC4791 CalDAV](https://tools.ietf.org/html/rfc4791)
 * [RFC6638 CalDAV Scheduling](https://tools.ietf.org/html/rfc6638)
