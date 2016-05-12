@@ -5,6 +5,9 @@
 **1.1**| 2016-04-12     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.1%22+is%3Aclosed)|
 **1.2**| 2016-05-17     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.2%22+is%3Aclosed)|
 **1.3**| 2016-06-14     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.3%22+is%3Aclosed)|
+**1.4**| 2016-07-12     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.4%22+is%3Aclosed)|
+**1.5**| 2016-08-09     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.5%22+is%3Aclosed)|
+**1.6**| 2016-09-13     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.6%22+is%3Aclosed)|
 **...**| ...            | ...               |           |
 
 ### Versioning Scheme
