@@ -5,7 +5,7 @@
 
 * **URL**
 
-  /v1/view
+  /v1/config
 
 * **Method:**
 
@@ -13,7 +13,7 @@
   
 *  **URL Params**
 
-  None
+  `{ key : "view" }`
 
 * **Data Params**
 
@@ -43,9 +43,10 @@
 
   ```javascript
     $.ajax({
-      url: "/v1/view",
+      url: "/v1/config",
       dataType: "json",
       type : "GET",
+      data : { key: "view" }
       success : function(r) {
         console.log(r);
       }
@@ -58,7 +59,7 @@
 
 * **URL**
 
-  /v1/view/{newView}
+  /v1/config/
 
 * **Method:**
 
@@ -66,18 +67,20 @@
   
 *  **URL Params**
 
-   **Required:**
+   None
+
+* **Data Params**
+
+  **Required:**
+
+    * `key='view'`
  
-    * `newView=[string]`
+    * `value=[string]`
 
      * **Possible values:**
        * `agendaDay`
         * `agendaWeek`
         * `month`
-
-* **Data Params**
-
-  None
 
 * **Success Response:**
 
@@ -102,9 +105,10 @@
 
   ```javascript
     $.ajax({
-      url: "/v1/view/month",
+      url: "/v1/config",
       dataType: "json",
       type : "POST",
+      data : { key: 'view', value: myview }
       success : function(r) {
         console.log(r);
       }
