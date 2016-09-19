@@ -1,12 +1,12 @@
 ## Overview
        | release date   | requires Nextcloud | Changelog |
 :-----:|---------------:|------------------:|----------:|
-**1.4**| 2016-09-12     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.4%22+is%3Aclosed)|
+**1.4**| 2016-09-12     | **9.0**           |-|
 **1.5**| 2016-10-11     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.5%22+is%3Aclosed)|
 **1.6**| 2016-11-08     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.6%22+is%3Aclosed)|
-**1.7**| 2016-12-03     | **?**             |           |
-**1.8**| 2017-01-10     | **?**             |           |
-**1.9**| 2017-02-14     | **?**             |           |
+**1.7**| 2016-12-03     | **?**             |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.7%22+is%3Aclosed)|
+**1.8**| 2017-01-10     | **?**             |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.8%22+is%3Aclosed)|
+**1.9**| 2017-02-14     | **?**             |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.9%22+is%3Aclosed)|
 **...**| ...            | ...               |           |
 
 ### Versioning Scheme
