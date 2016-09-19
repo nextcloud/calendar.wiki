@@ -1,13 +1,12 @@
 ## Overview
-       | release date   | requires ownCloud | Changelog |
+       | release date   | requires Nextcloud | Changelog |
 :-----:|---------------:|------------------:|----------:|
-**1.0**| 2016-03-08     | **9.0**           | -         |
-**1.1**| 2016-04-12     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.1%22+is%3Aclosed)|
-**1.2**| 2016-05-17     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.2%22+is%3Aclosed)|
-**1.3**| 2016-06-14     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.3%22+is%3Aclosed)|
-**1.4**| 2016-07-12     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.4%22+is%3Aclosed)|
-**1.5**| 2016-08-09     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.5%22+is%3Aclosed)|
-**1.6**| 2016-09-13     | **9.0**           |[Issues](https://github.com/owncloud/calendar-rework/issues?q=is%3Aissue+milestone%3A%22Version+1.6%22+is%3Aclosed)|
+**1.4**| 2016-09-12     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.4%22+is%3Aclosed)|
+**1.5**| 2016-10-11     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.5%22+is%3Aclosed)|
+**1.6**| 2016-11-08     | **9.0**           |[Issues](https://github.com/nextcloud/calendar/issues?q=is%3Aissue+milestone%3A%22Version+1.6%22+is%3Aclosed)|
+**1.7**| 2016-12-03     | **?**             |           |
+**1.8**| 2017-01-10     | **?**             |           |
+**1.9**| 2017-02-14     | **?**             |           |
 **...**| ...            | ...               |           |
 
 ### Versioning Scheme
