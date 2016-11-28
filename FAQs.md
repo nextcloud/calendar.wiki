@@ -16,3 +16,6 @@ You can track the progress in [core#22735](https://github.com/owncloud/core/issu
 > Why can't I see the share icon in the left sidebar?
 
 You most likely use an ad-blocker that causes this trouble. Please disable it for Nextcloud.
+
+Other things:
+- Please note that **mod_security** is known to cause issues. Please disable it.
