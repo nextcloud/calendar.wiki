@@ -12,7 +12,7 @@
 ### Versioning Scheme
 The Nextcloud calendar app uses the [semantic versioning](http://semver.org).
 
-### Supported ownCloud versions
+### Supported Nextcloud versions
 We aim to maintain only one version of the app that works for all Nextcloud versions.  
 If maintaining support for an older Nextcloud version required unreasonable effort, we would consider dropping support for it.
 
