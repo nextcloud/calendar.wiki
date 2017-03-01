@@ -3,7 +3,7 @@ Please take a close look at the [coding style guidelines](https://docs.nextcloud
 
 ##### Getting the source code
 An app-folder's name must always equal the appid. Be sure the folder is called `calendar`.
-> git clone git@nextcloud/calendar.git
+> git clone git@github.com:nextcloud/calendar.git
 
 ##### Contributing code
 Please don't push directly into master. We would rather ask you to send pull requests.
@@ -13,7 +13,7 @@ In order to constantly increase the quality of our software we can no longer acc
 ##### Building JavaScript
 
 In order to modify our javascript, you need to install a few tools.
-Please make sure you have [node and npm](https://docs.npmjs.com/getting-started/installing-node) installed on your development machine.
+Please make sure you have [node and yarn](https://docs.npmjs.com/getting-started/installing-node) installed on your development machine.
 
 Simply run the following commands to setup your development environment:
 
