@@ -23,7 +23,7 @@
 
 * **Success Response:**
 
-  ```ics
+```ics
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
 X-LIC-LOCATION:Europe/Berlin
@@ -42,7 +42,7 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
 END:STANDARD
 END:VTIMEZONE
-  ```
+```
 
 * **Error Response:**
 
