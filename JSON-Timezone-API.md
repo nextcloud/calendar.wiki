@@ -48,13 +48,13 @@ END:VTIMEZONE
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:**
-  ```javascript
+```javascript
 { message: "Current user is not logged in" }
-  ```
+```
 
 * **Sample Call:**
 
-  ```javascript
+```javascript
     $.ajax({
       url: "/v1/timezones/Europe/Berlin",
       dataType: "json",
@@ -63,4 +63,4 @@ END:VTIMEZONE
         console.log(r);
       }
     });
-  ```
+```
