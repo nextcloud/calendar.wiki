@@ -7,7 +7,7 @@
 |**1.5.0**| 2017-01-17     | **9.0+**           |[-->](https://github.com/nextcloud/calendar/blob/master/CHANGELOG.md#150---2017-01-17)|
 |**1.5.1**| 2017-02-28     | **9.0+**           |[-->](https://github.com/nextcloud/calendar/blob/master/CHANGELOG.md#151---2017-02-28)|
 |**1.5.2**| 2017-03-21     | **9.0+**           |[-->](https://github.com/nextcloud/calendar/blob/v1.5.2/CHANGELOG.md#152---2017-03-21)|
-|**1.6.0**| 2017-04-11     | **9.0+**           | tba |
+|**1.6.0**| 2017-04-11     | **11.0+**           | tba |
 |**1.7.0**| 2017-06-13     | **?**             | tba |
 |**1.8.0**| 2017-08-08     | **?**             | tba |
 |**1.9.0**| 2017-11-14     | **?**             | tba |
