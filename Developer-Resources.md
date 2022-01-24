@@ -50,7 +50,7 @@
 * `{http://owncloud.org/ns}group` contact group name
 
 #### Sharing
-This part mixes files, address book and calendar sharing, so not everything might be relevant!
+> This part mixes files, address book and calendar sharing, so not everything might be relevant!
 
 * `{http://owncloud.org/ns}principal` ?
 * `{http://owncloud.org/ns}owner-principal` to identify the principal for the calendar owner
