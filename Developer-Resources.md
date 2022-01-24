@@ -11,13 +11,14 @@
 
 ### Specific features
 * [iCalendar Transport-Independent Interoperability Protocol (iTIP) (*RFC 5546*)](https://www.rfc-editor.org/rfc/rfc5546)
+* [iCalendar Message-Based Interoperability Protocol (iMIP) (*RFC 6047*)] https://datatracker.ietf.org/doc/html/rfc6047
 * [CalDAV Scheduling (*RFC 6638*)](https://tools.ietf.org/html/rfc6638)
 * [Calendar Availability (*RFC 7953*)](https://www.rfc-editor.org/rfc/rfc7953)
 
 ### Recent RFCs
-* ["VALARM" Extensions for iCalendar (*RFC 9074*)](https://www.rfc-editor.org/rfc/rfc9074.html)
-* [Event Publishing Extensions to iCalendar (*RFC 9073*)](https://www.rfc-editor.org/rfc/rfc9073.html)
 * [Calendaring Extensions to WebDAV (CalDAV): Managed Attachments (*RFC 8607*)](https://www.rfc-editor.org/rfc/rfc8607.html)
+* [Event Publishing Extensions to iCalendar (*RFC 9073*)](https://www.rfc-editor.org/rfc/rfc9073.html)
+* ["VALARM" Extensions for iCalendar (*RFC 9074*)](https://www.rfc-editor.org/rfc/rfc9074.html)
 
 ### Upcoming Drafts
 * [Support for iCalendar Relationships (*draft-ietf-calext-ical-relations*)](https://www.ietf.org/archive/id/draft-ietf-calext-ical-relations-09.html)
