@@ -40,3 +40,4 @@
   Support from Sabre is based on [an old abandoned draft](https://datatracker.ietf.org/doc/html/draft-pot-caldav-sharing-01)
 * ✅ [Calendar User Proxy Functionality in CalDAV](https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-proxy.txt)
 * Apple has some more non-standard extensions in https://github.com/apple/ccs-calendarserver/tree/master/doc/Extensions
+* Nextcloud's own specific properties https://github.com/nextcloud/calendar/wiki/Nextcloud-specific-properties
