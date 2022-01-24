@@ -11,7 +11,7 @@
 
 ### Specific features
 * [iCalendar Transport-Independent Interoperability Protocol (iTIP) (*RFC 5546*)](https://www.rfc-editor.org/rfc/rfc5546)
-* [iCalendar Message-Based Interoperability Protocol (iMIP) (*RFC 6047*)] https://datatracker.ietf.org/doc/html/rfc6047
+* [iCalendar Message-Based Interoperability Protocol (iMIP) (*RFC 6047*)](https://datatracker.ietf.org/doc/html/rfc6047)
 * [CalDAV Scheduling (*RFC 6638*)](https://tools.ietf.org/html/rfc6638)
 * [Calendar Availability (*RFC 7953*)](https://www.rfc-editor.org/rfc/rfc7953)
 
