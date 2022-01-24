@@ -1,6 +1,8 @@
 ## Resources
 * [Building a CalDAV client](http://sabre.io/dav/building-a-caldav-client/)
 * [jsical reference](http://mozilla-comm.github.io/ical.js/api/index.html)
+* [CalConnect](https://www.calconnect.org) [resources list](https://www.calconnect.org/resources/getting-started/caldav-and-carddav)
+* [CalConnect glossary](https://www.calconnect.org/resources/glossary)
 
 ## RFCs
 *(Support means support at the server level, not that we have all the features in the Calendar app or the groupware settings)*
