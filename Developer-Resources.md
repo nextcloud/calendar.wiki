@@ -56,6 +56,7 @@ This part mixes files, address book and calendar sharing, so not everything migh
 * `{http://owncloud.org/ns}owner-principal` to identify the principal for the calendar owner
 * `{http://owncloud.org/ns}owner-displayname` to identify the the calendar owner's display name
 * `{http://owncloud.org/ns}group-share` if the share is a group share ?
+* `{http://owncloud.org/ns}share-types` the type of shares (see `OCP\Share\IShare`)
 
 ##### Share invitations
 * `{http://owncloud.org/ns}invite` to list invitations
@@ -72,10 +73,11 @@ This part mixes files, address book and calendar sharing, so not everything migh
       * `{http://owncloud.org/ns}read-write`
 
 ##### List sharees
-* `{http://nextcloud.com/ns}sharee` a sharee with the following children properties
-  * `{http://nextcloud.com/ns}id`
-  * `{http://nextcloud.com/ns}display-name`
-  * `{http://nextcloud.com/ns}type`
+* `{http://nextcloud.org/ns}sharees` gives a list of
+  * `{http://nextcloud.com/ns}sharee` a sharee with the following children properties
+    * `{http://nextcloud.com/ns}id`
+    * `{http://nextcloud.com/ns}display-name`
+    * `{http://nextcloud.com/ns}type`
 
 ##### Manage shares
 * `{http://owncloud.org/ns}share` for sharing
