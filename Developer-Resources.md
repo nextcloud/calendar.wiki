@@ -30,4 +30,4 @@
 
 ## Non-standard
 * [CalDAV: Calendar User Notifications](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-notifications.txt?order=name)
-* [CalDAV Sharing](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-sharing.txt)
+* [Shared and Published Calendars in CalDAV](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-sharing.txt)
