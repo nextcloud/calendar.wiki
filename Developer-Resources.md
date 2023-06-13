@@ -24,20 +24,23 @@
 * ❌ [Calendaring Extensions to WebDAV (CalDAV): Managed Attachments (*RFC 8607*)](https://www.rfc-editor.org/rfc/rfc8607.html)
 * ❌ [Event Publishing Extensions to iCalendar (*RFC 9073*)](https://www.rfc-editor.org/rfc/rfc9073.html)
 * ❌ ["VALARM" Extensions for iCalendar (*RFC 9074*)](https://www.rfc-editor.org/rfc/rfc9074.html)
+* ❌ [Support for iCalendar Relationships (*RFC 9253*)](https://www.rfc-editor.org/rfc/rfc9253.html)
 
 ### Upcoming Drafts
-* [Support for iCalendar Relationships (*draft-ietf-calext-ical-relations*)](https://www.ietf.org/archive/id/draft-ietf-calext-ical-relations-09.html)
-* [Serverside Subscriptions (*draft-ietf-calext-serverside-subscriptions*)](https://datatracker.ietf.org/doc/html/draft-ietf-calext-serverside-subscriptions-01)
+* [JSCalendar: Converting from and to iCalendar (*draft-ietf-calext-jscalendar-icalendar*)](https://www.ietf.org/archive/id/draft-ietf-calext-jscalendar-icalendar-07.html)
+* [Calendar subscription upgrades (*draft-ietf-calext-subscription-upgrade*)](https://www.ietf.org/archive/id/draft-ietf-calext-subscription-upgrade-08.html)
+* [VPOLL: Consensus Scheduling Component for iCalendar (*draft-ietf-calext-vpoll*)](https://www.ietf.org/archive/id/draft-ietf-calext-vpoll-04.html)
+
+### Abandonned drafts
 * [Support for Series in iCalendar (*draft-ietf-calext-icalendar-series*)](https://www.ietf.org/archive/id/draft-ietf-calext-icalendar-series-03.html)
 * [Task Extensions to iCalendar (*draft-apthorp-ical-tasks*)](https://www.ietf.org/archive/id/draft-apthorp-ical-tasks-02.html)
-* [JSCalendar: Converting from and to iCalendar (*draft-ietf-calext-jscalendar-icalendar*)](https://www.ietf.org/archive/id/draft-ietf-calext-jscalendar-icalendar-06.html)
-* [Calendar subscription upgrades (*draft-ietf-calext-subscription-upgrade*)](https://www.ietf.org/archive/id/draft-ietf-calext-subscription-upgrade-04.html)
-* [VPOLL: Consensus Scheduling Component for iCalendar (*draft-ietf-calext-vpoll*)](https://www.ietf.org/archive/id/draft-ietf-calext-vpoll-02.html)
+* [Serverside Subscriptions (*draft-ietf-calext-serverside-subscriptions-02*)](https://www.ietf.org/archive/id/draft-ietf-calext-serverside-subscriptions-02.html)
 
 ### Non-standard
 * ❌ [CalDAV: Calendar User Notifications](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-notifications.txt?order=name)
 * ✅ [Shared and Published Calendars in CalDAV](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-sharing.txt)
-  Support from Sabre is based on [an old abandoned draft](https://datatracker.ietf.org/doc/html/draft-pot-caldav-sharing-01)
+  Support from Sabre is based on [an old abandoned draft](https://datatracker.ietf.org/doc/html/draft-pot-caldav-sharing-01) (`draft-pot-caldav-sharing-01
+`)
 * ✅ [Calendar User Proxy Functionality in CalDAV](https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-proxy.txt)
 * Apple has some more non-standard extensions in https://github.com/apple/ccs-calendarserver/tree/master/doc/Extensions
 * Nextcloud's own specific properties https://github.com/nextcloud/calendar/wiki/Nextcloud-specific-properties
