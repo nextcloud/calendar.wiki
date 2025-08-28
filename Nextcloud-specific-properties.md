@@ -11,7 +11,7 @@
 
 * `{http://owncloud.org/ns}principal` ?
 * `{http://owncloud.org/ns}owner-principal` to identify the principal for the calendar owner
-* `{http://owncloud.org/ns}owner-displayname` to identify the the calendar owner's display name
+* `{http://nextcloud.org/ns}owner-displayname` to identify the the calendar owner's display name
 * `{http://owncloud.org/ns}group-share` if the share is a group share ?
 * `{http://owncloud.org/ns}share-types` the type of shares (see `OCP\Share\IShare`)
 
