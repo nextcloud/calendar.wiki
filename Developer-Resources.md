@@ -37,8 +37,8 @@
 * [Serverside Subscriptions (*draft-ietf-calext-serverside-subscriptions-02*)](https://www.ietf.org/archive/id/draft-ietf-calext-serverside-subscriptions-02.html)
 
 ### Non-standard
-* ❌ [CalDAV: Calendar User Notifications](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-notifications.txt?order=name)
-* ✅ [Shared and Published Calendars in CalDAV](https://trac.calendarserver.org/browser/CalendarServer/trunk/doc/Extensions/caldav-sharing.txt)
+* ❌ [CalDAV: Calendar User Notifications](https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-notifications.txt)
+* ✅ [Shared and Published Calendars in CalDAV](https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-sharing.txt)
   Support from Sabre is based on [an old abandoned draft](https://datatracker.ietf.org/doc/html/draft-pot-caldav-sharing-01) (`draft-pot-caldav-sharing-01
 `)
 * ✅ [Calendar User Proxy Functionality in CalDAV](https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-proxy.txt)
